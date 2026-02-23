@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Symphony — Interactive Universe</title>
+    <meta name="description" content="An immersive interactive cosmic experience. Explore the universe, create supernovae, bend spacetime, and listen to the symphony of the cosmos.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo+2:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="cosmicCanvas"></canvas>
+    
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-ring">
+                <div class="ring r1"></div>
+                <div class="ring r2"></div>
+                <div class="ring r3"></div>
+            </div>
+            <h1 class="loading-title">COSMIC SYMPHONY</h1>
+            <p class="loading-subtitle">Initializing the Universe...</p>
+            <div class="loading-bar">
+                <div class="loading-progress" id="loadingProgress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Welcome Modal -->
+    <div id="welcomeModal" class="welcome-modal hidden">
+        <div class="welcome-content">
+            <div class="welcome-glow"></div>
+            <h1>🌌 Cosmic Symphony</h1>
+            <p class="welcome-desc">Welcome to your personal universe. Interact with the cosmos — create stars, summon black holes, paint nebulae, and listen to the music of spacetime.</p>
+            <div class="controls-grid">
+                <div class="control-item">
+                    <span class="key">🖱️ Move</span>
+                    <span class="action">Guide gravitational waves</span>
+                </div>
+                <div class="control-item">
+                    <span class="key">🖱️ Click</span>
+                    <span class="action">Create supernova</span>
+                </div>
+                <div class="control-item">
+                    <span class="key">🖱️ Hold</span>
+                    <span class="action">Summon black hole</span>
+                </div>
+                <div class="control-item">
+                    <span class="key">1-5</span>
+                    <span class="action">Switch cosmic modes</span>
+                </div>
+                <div class="control-item">
+                    <span class="key">Space</span>
+                    <span class="action">Time warp pulse</span>
+                </div>
+                <div class="control-item">
+                    <span class="key">M</span>
+                    <span class="action">Toggle cosmic music</span>
+                </div>
+            </div>
+            <button id="enterBtn" class="enter-btn">
+                <span>Enter the Cosmos</span>
+                <div class="btn-particles"></div>
+            </button>
+        </div>
+    </div>
+
+    <!-- HUD -->
+    <div id="hud" class="hud hidden">
+        <!-- Mode Selector -->
+        <div class="mode-panel">
+            <div class="mode-btn active" data-mode="galaxy" data-key="1">
+                <span class="mode-icon">🌀</span>
+                <span class="mode-label">Galaxy</span>
+            </div>
+            <div class="mode-btn" data-mode="nebula" data-key="2">
+                <span class="mode-icon">🌈</span>
+                <span class="mode-label">Nebula</span>
+            </div>
+            <div class="mode-btn" data-mode="blackhole" data-key="3">
+                <span class="mode-icon">⚫</span>
+                <span class="mode-label">Singularity</span>
+            </div>
+            <div class="mode-btn" data-mode="aurora" data-key="4">
+                <span class="mode-icon">✨</span>
+                <span class="mode-label">Aurora</span>
+            </div>
+            <div class="mode-btn" data-mode="genesis" data-key="5">
+                <span class="mode-icon">💥</span>
+                <span class="mode-label">Genesis</span>
+            </div>
+        </div>
+
+        <!-- Stats Panel -->
+        <div class="stats-panel">
+            <div class="stat">
+                <span class="stat-label">PARTICLES</span>
+                <span class="stat-value" id="particleCount">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">ENERGY</span>
+                <span class="stat-value" id="energyLevel">∞</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">FPS</span>
+                <span class="stat-value" id="fpsCounter">60</span>
+            </div>
+        </div>
+
+        <!-- Audio Toggle -->
+        <div class="audio-toggle" id="audioToggle">
+            <span class="audio-icon">🔊</span>
+            <span class="audio-label">COSMIC AUDIO</span>
+        </div>
+    </div>
+
+    <script src="cosmos.js"></script>
+</body>
+</html>
